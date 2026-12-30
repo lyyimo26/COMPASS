@@ -1,0 +1,151 @@
+{
+  "instrument": "EQ-5D-3L",
+  "value_set": "US",
+  "lower_age": [
+    18,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80
+  ],
+  "norm": [
+    0.922,
+    0.901,
+    0.871,
+    0.842,
+    0.823,
+    0.79,
+    0.736
+  ],
+  "norm_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2634296/",
+  "norm_locator": "Table 1, age-specific mean EQ-5D, US community preferences",
+  "reference_burden": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "lower_bound": -0.109,
+  "upper_bound": 1.0,
+  "bounds_source": "https://doi.org/10.1097/00005650-200503000-00003",
+  "diabetes": {
+    "coefficient": -0.0351,
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2634296/",
+    "locator": "Table 3, ICD-9 250",
+    "mapping": "The diabetes coefficient represents type 2 diabetes."
+  },
+  "groups": [
+    {
+      "name": "coronary",
+      "effects": {
+        "mi": {
+          "coefficient": -0.0409,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2634296/",
+          "locator": "Table 3, ICD-9 410",
+          "mapping": "The acute myocardial infarction decrement also applies in subsequent years."
+        },
+        "angina": {
+          "coefficient": -0.0412,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2634296/",
+          "locator": "Table 3, ICD-9 413",
+          "mapping": "Angina and myocardial infarction share one coronary disease group."
+        }
+      }
+    },
+    {
+      "name": "stroke",
+      "effects": {
+        "stroke": {
+          "coefficient": -0.0524,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2634296/",
+          "locator": "Table 3, ICD-9 436",
+          "mapping": "The same stroke decrement applies across severity levels and subsequent years."
+        }
+      }
+    },
+    {
+      "name": "heart_failure",
+      "effects": {
+        "chf": {
+          "coefficient": -0.0635,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2634296/",
+          "locator": "Table 3, ICD-9 428",
+          "mapping": "Heart failure."
+        }
+      }
+    },
+    {
+      "name": "renal_failure",
+      "effects": {
+        "egfr_30": {
+          "coefficient": -0.0603,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2634296/",
+          "locator": "Table 3, ICD-9 586",
+          "mapping": "Unspecified renal failure represents eGFR below 30 mL/min/1.73 m2."
+        },
+        "dialysis": {
+          "coefficient": -0.06,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3476906/",
+          "locator": "Table 3, Dialysis",
+          "mapping": "Dialysis and severe kidney disease share one group."
+        }
+      }
+    },
+    {
+      "name": "vision",
+      "effects": {
+        "laser_retina": {
+          "coefficient": -0.0156,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2634296/",
+          "locator": "Table 3, ICD-9 362",
+          "mapping": "Retinal disease represents the indication for laser therapy."
+        },
+        "blindness": {
+          "coefficient": -0.0498,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2634296/",
+          "locator": "Table 3, ICD-9 369",
+          "mapping": "The source combines blindness and low vision."
+        }
+      }
+    },
+    {
+      "name": "foot_neuropathy",
+      "effects": {
+        "neurop": {
+          "coefficient": -0.039,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3476906/",
+          "locator": "Table 3, Neuropathy (not painful)",
+          "mapping": "Nonpainful neuropathy."
+        },
+        "ulcer": {
+          "coefficient": -0.0272,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2634296/",
+          "locator": "Table 3, ICD-9 707",
+          "mapping": "Chronic skin ulcer represents diabetic foot ulcer."
+        },
+        "amputation": {
+          "coefficient": -0.108,
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3476906/",
+          "locator": "Table 3, Amputation",
+          "mapping": "The TRIAD severity category for amputation includes neuropathy."
+        }
+      }
+    }
+  ],
+  "unsupported": [
+    "revasc",
+    "microalbuminuria",
+    "macroalbuminuria",
+    "egfr_60",
+    "hypoglycemia_any",
+    "hypoglycemia_medical"
+  ],
+  "limitations": [
+    "The example applies age norms directly. Within each group only the largest utility decrement applies."
+  ]
+}

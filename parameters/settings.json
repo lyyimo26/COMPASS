@@ -1,0 +1,62 @@
+{
+  "years": 20,
+  "currency": "USD",
+  "price_year": 2022,
+  "discount_cost": 0.03,
+  "discount_qaly": 0.03,
+  "annual_diabetes_cost": 5810,
+  "cost_source": "https://meps.ahrq.gov/mepsweb/data_files/publications/st568/stat568.shtml",
+  "incidence_age_rates": {
+    "lower_age": [
+      20,
+      40,
+      60,
+      80
+    ],
+    "annual_hazard": [
+      0.004,
+      0.009,
+      0.014,
+      0.012
+    ]
+  },
+  "mortality_rates": {
+    "male": {
+      "20": 0.00053,
+      "25": 0.0008026,
+      "30": 0.0012155,
+      "35": 0.0018407,
+      "40": 0.0027874,
+      "45": 0.0042212,
+      "50": 0.0063925,
+      "55": 0.0096806,
+      "60": 0.01466,
+      "65": 0.0222007,
+      "70": 0.03362,
+      "75": 0.0509132,
+      "80": 0.0771014,
+      "85": 0.1167601,
+      "90": 0.1768181,
+      "95": 0.2677682
+    },
+    "female": {
+      "20": 0.00039,
+      "25": 0.0005906,
+      "30": 0.0008944,
+      "35": 0.0013544,
+      "40": 0.0020511,
+      "45": 0.0031062,
+      "50": 0.0047039,
+      "55": 0.0071234,
+      "60": 0.0107875,
+      "65": 0.0163363,
+      "70": 0.0247393,
+      "75": 0.0374644,
+      "80": 0.056735,
+      "85": 0.0859178,
+      "90": 0.1301115,
+      "95": 0.197037
+    }
+  },
+  "rate_source": "Illustrative annual hazards for the synthetic cohort. Mortality before diabetes uses 5-year age bands, with an open upper band at age 95."
+}

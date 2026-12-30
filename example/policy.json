@@ -1,0 +1,21 @@
+{
+  "mechanism": "purchase_ratio",
+  "ratios": {
+    "SSB": 0.8
+  },
+  "purchase_to_intake": 1.0,
+  "intake_mapping": {
+    "SSB": "ssb_ml"
+  },
+  "risk": {
+    "unit": "mL/day",
+    "per_unit": 354.88235475,
+    "relative_hazard": 1.25
+  },
+  "risk_source": "Della Corte et al (2025), relative risk per 12 US fl oz/day, used as a hazard ratio approximation.",
+  "effect_years": 20,
+  "cost_years": 20,
+  "startup_cost": 5000,
+  "annual_cost": 2500,
+  "wtp_per_qaly": 50000
+}

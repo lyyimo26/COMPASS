@@ -1,0 +1,16 @@
+[
+  {
+    "years": 20,
+    "currency": "USD",
+    "price_year": 2022,
+    "incremental_qaly": 2.1291284317521786,
+    "incremental_medical_cost": -490512.6816088483,
+    "policy_implementation_cost": 42747.4697802871,
+    "incremental_total_cost": -447765.21182856115,
+    "icer": null,
+    "wtp_per_qaly": 50000,
+    "incremental_net_monetary_benefit": 554221.63341617,
+    "decision": "dominant",
+    "decision_scope": "Illustrative cohort, diabetes care and policy implementation"
+  }
+]
